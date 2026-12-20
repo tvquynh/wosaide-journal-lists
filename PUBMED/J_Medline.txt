@@ -304375,6 +304375,14 @@ ISSN (Online): 2731-717X
 IsoAbbr: Psychotherapie (Heidelb)
 NlmId: 9918383865606676
 --------------------------------------------------------
+JrId: 55150
+JournalTitle: Paramedicine
+MedAbbr: Paramedicine
+ISSN (Print): 
+ISSN (Online): 2753-6386
+IsoAbbr: Paramedicine
+NlmId: 9918680587506676
+--------------------------------------------------------
 JrId: 55151
 JournalTitle: Chem circularity
 MedAbbr: Chem Circ
@@ -304742,6 +304750,14 @@ ISSN (Print):
 ISSN (Online): 3091-3888
 IsoAbbr: Npj Struct Biol
 NlmId: 9919273552406676
+--------------------------------------------------------
+JrId: 55210
+JournalTitle: Applied spectroscopy practica
+MedAbbr: Appl Spectrosc Pract
+ISSN (Print): 
+ISSN (Online): 2755-1857
+IsoAbbr: Appl Spectrosc Pract
+NlmId: 9919262216506676
 --------------------------------------------------------
 JrId: 55211
 JournalTitle: Practical assessment, research & evaluation : PARE
@@ -305151,6 +305167,14 @@ ISSN (Online): 3070-5428
 IsoAbbr: Digit Med Eng
 NlmId: 9919282353306676
 --------------------------------------------------------
+JrId: 55272
+JournalTitle: Austrian journal of statistics
+MedAbbr: Austrian J Stat
+ISSN (Print): 
+ISSN (Online): 
+IsoAbbr: Austrian J Stat
+NlmId: 9919282136306676
+--------------------------------------------------------
 JrId: 55277
 JournalTitle: Nature progress. Oncology
 MedAbbr: Nat Prog Oncol
@@ -305166,6 +305190,14 @@ ISSN (Print):
 ISSN (Online): 3120-4201
 IsoAbbr: Nat Prog Brain Health
 NlmId: 9919282139406676
+--------------------------------------------------------
+JrId: 55280
+JournalTitle: Neuroimaging
+MedAbbr: Neuroimaging
+ISSN (Print): 
+ISSN (Online): 3042-8807
+IsoAbbr: Neuroimaging
+NlmId: 9919282248206676
 --------------------------------------------------------
 JrId: 55281
 JournalTitle: Journal of information display
