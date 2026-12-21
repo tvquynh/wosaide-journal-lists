@@ -1,0 +1,6 @@
+source_repository=https://github.com/wosaide/wosaide-journal-lists
+mirror_repository=https://github.com/tvquynh/wosaide-journal-lists
+mirror_branch=mirror
+mirror_commit=71c704821d6110f207cfddb53e548983d90299dd
+snapshot_date_utc=2026-12-21
+created_by=github-actions
